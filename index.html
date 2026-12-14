@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhavesh Shah - Homepage</title>
+<meta name="claude:search" content="A personal academic homepage for a distributed-systems researcher and data engineer applying to PhD programs. Visitors read an About section, news, research projects with hand-drawn block diagrams, a manuscript, industry experience, education and skills, and can download a CV. It looks like a classic AcadHomepage-style academic site: a fixed top menu, a left sidebar with profile photo and links, and white content with emoji section headings.">
+<meta name="description" content="Bhavesh Shah is a data engineer and independent distributed-systems researcher, building MORE-KV to reduce vector-clock metadata overhead in replicated key-value stores.">
+<meta property="og:title" content="Bhavesh Shah">
+<meta property="og:description" content="Distributed systems research and data engineering. Applying to PhD programs.">
+<style>
+:root{color-scheme:light;--ink:#494e52;--soft:#7a8288;--line:#eaeced;--link:#24508f;--hi:#2f9e44}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:var(--link)}a:hover{color:#163566}
+strong{color:#3d4144}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top nav{max-width:1280px;margin:0 auto;padding:0 24px;display:flex;gap:30px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.top a{flex:none;color:var(--soft);text-decoration:none;padding:16px 0 14px;font-size:16px;border-bottom:2px solid transparent}
+.top a:hover,.top a:focus-visible{color:var(--ink);border-bottom-color:#f08c00;outline:none}
+.top a.home{color:var(--ink);font-weight:600;margin-right:30px}
+</style>
+<header class="top">
+  <nav aria-label="Sections">
+    <a class="home" href="#about">Homepage</a>
+    <a href="#about">About Me</a>
+    <a href="#news">News</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#industry">Industry Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+  </nav>
+</header>
+
+<style>
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px}
+.side{position:sticky;top:76px;align-self:start;padding-top:44px}
+.avatar{position:relative;width:200px;height:200px;border-radius:50%;padding:5px;border:1px solid var(--line);background:#fff}
+.avatar span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#e7f5ff;color:#1971c2;font-size:64px;font-weight:600;letter-spacing:2px}
+.avatar img{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);border-radius:50%;object-fit:cover}
+.side h1{font-size:27px;line-height:1.2;font-weight:600;margin:20px 0 10px;color:#3d4144}
+.side .bio{font-size:16px;line-height:1.55;margin:0 0 18px}
+.side ul{list-style:none;margin:0;padding:0;font-size:16px}
+.side li{margin:0 0 11px;display:flex;gap:10px;align-items:center}
+.side li svg{width:17px;height:17px;flex:none;fill:#3d4144}
+.side li a{color:var(--ink);text-decoration:none}
+.side li a:hover{color:var(--link);text-decoration:underline}
+.side svg.li{fill:#0a66c2}.side svg.oc{fill:#a6ce39}
+@media(max-width:900px){
+  .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+  .side{position:static;padding-top:28px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 20px;align-items:center}
+  .avatar{width:120px;height:120px;grid-row:span 2}.avatar span{font-size:40px}
+  .side h1{margin:0;font-size:24px;align-self:end}.side .bio{margin:0;align-self:start}
+  .side ul{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .side li{margin:0}
+}
+</style>
+<div class="wrap">
+<aside class="side">
+  <div class="avatar"><span aria-hidden="true">BS</span><img src="images/profile.jpg" alt="Photo of Bhavesh Shah" onerror="this.remove()"></div>
+  <h1>Bhavesh Shah</h1>
+  <p class="bio">Data engineer and independent researcher in distributed systems, applying to PhD programs.</p>
+  <!-- Icons: Font Awesome Free 6.5.1, CC BY 4.0, https://fontawesome.com/license/free -->
+  <ul>
+    <li><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg><a href="mailto:shah.bhavesh489@gmail.com">Email</a></li>
+    <li><svg viewBox="0 0 448 512" aria-hidden="true" class="li"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg><a href="https://www.linkedin.com/in/shah989/">LinkedIn</a></li>
+    <li><svg viewBox="0 0 496 512" aria-hidden="true"><path d="M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></svg><a href="https://github.com/shah-bhavesh489">GitHub</a></li>
+    <li><svg viewBox="0 0 512 512" aria-hidden="true" class="oc"><path d="M294.75 188.19h-45.92V342h47.47c67.62 0 83.12-51.34 83.12-76.91 0-41.64-26.54-76.9-84.67-76.9zM256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm-80.79 360.76h-29.84v-207.5h29.84zm-14.92-231.14a19.57 19.57 0 1 1 19.57-19.57 19.64 19.64 0 0 1-19.57 19.57zM300 369h-81V161.26h80.6c76.73 0 110.44 54.83 110.44 103.85C410 318.39 368.38 369 300 369z"/></svg><a href="https://orcid.org/0009-0006-9779-2172">ORCID</a></li>
+    <li><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM112 256H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16z"/></svg><a href="files/Bhavesh_Shah_CV.pdf">CV (PDF)</a></li>
+  </ul>
+</aside>
+
+<main>
+<style>
+main{padding:40px 0 64px}
+main p{margin:0 0 14px}
+main h2{font-size:25px;font-weight:600;color:#3d4144;margin:40px 0 14px;line-height:1.3}
+main h3{font-size:19px;font-weight:600;color:#3d4144;margin:26px 0 4px;line-height:1.4}
+.when{font-style:italic;margin:0 0 6px}
+main ul{padding-left:22px;margin:0 0 14px}
+main li{margin:0 0 8px}
+figure{margin:16px 0 18px}
+figure img{display:block;width:100%;max-width:940px;height:auto;margin:0 auto}
+.mail{font-size:15px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px;padding:0;list-style:none}
+.tags li{margin:0;padding:3px 12px;border-radius:999px;font-size:15px;border:1px solid}
+</style>
+
+<section id="about">
+<p>Hi! I'm <strong>Bhavesh Shah</strong>, a data engineer with several years of industry experience building large-scale data pipelines. I'm now doing independent research in <strong>distributed systems</strong>, and I'm <strong>applying to PhD programs</strong>.</p>
+<p>My research interests are in <strong>distributed systems, data management and computing infrastructure</strong>, with a focus on scalable data processing, distributed execution, resource management, coordination and system reliability. I'm particularly interested in efficient, dependable infrastructure for <strong>edge computing</strong> and <strong>agentic AI</strong>, and in adaptive, decentralized mechanisms that let systems respond to changing application requirements and operating conditions.</p>
+<ul class="tags" aria-label="Research interests">
+  <li style="color:#1971c2;background:#e7f5ff">distributed systems</li>
+  <li style="color:#2f9e44;background:#ebfbee">data management</li>
+  <li style="color:#c77700;background:#fff9db">edge computing</li>
+  <li style="color:#6741d9;background:#f3f0ff">infrastructure for agentic AI</li>
+  <li style="color:#0c8599;background:#e3fafc">coordination &amp; reliability</li>
+</ul>
+<p>Since May 2026, I have been building <strong>MORE-KV</strong>, a replicated key-value store that reduces vector-clock metadata overhead, mentored by <a href="https://ics.uci.edu/people/faisal-nawab/">Prof. Faisal Nawab</a> (UC Irvine). Before that, I spent several years as a data engineer, most recently at <strong>Objects On Net</strong> and <strong>Epsilon</strong>. There I built Spark pipelines on AWS and Azure, with a focus on incremental state processing, checkpointing and pipeline reliability.</p>
+<p>I hold an <strong>M.S. in Analytics</strong> from Harrisburg University of Science and Technology, an <strong>M.S. in Computer Engineering</strong> from the New Jersey Institute of Technology and a <strong>B.E. in Instrumentation Engineering</strong> from the University of Mumbai. <a href="files/Bhavesh_Shah_CV.pdf">CV (PDF)</a></p>
+</section>
+
+<section id="news">
+<h2>🔥 News</h2>
+<ul>
+  <li><strong>Dec 2026</strong> 🎓 Applying to <strong>PhD programs</strong> in distributed systems.</li>
+  <li><strong>Dec 2026</strong> 📝 Preparing the <strong>MORE-KV</strong> manuscript for submission to an <strong>ACM</strong> venue. An arXiv preprint will follow.</li>
+  <li><strong>May 2026</strong> 🔬 Started independent research on vector-clock metadata overhead, mentored by Prof. Faisal Nawab (UC Irvine).</li>
+</ul>
+</section>
+
+<section id="research">
+<h2>🔬 Research Experience</h2>
+
+<h3>1. MORE-KV: Reducing Vector-Clock Metadata Overhead with Shared Causal Baselines</h3>
+<p class="when">May 2026 – Present · Ongoing independent research</p>
+<p class="mail">Conducted independently of UC Irvine and EdgeLab, under the mentorship of Prof. Faisal Nawab (UC Irvine).</p>
+<figure><a href="images/research-morekv.svg" title="Open full size"><img src="images/research-morekv.svg" alt="Hand-drawn diagram of the MORE-KV write path: a client sends a write with its compact causal context to an origin replica, which checks dependencies, assigns an exact timestamp, applies the write and replicates only a baseline version plus the changed clock entries to other replicas, which rebuild the timestamp and apply or hold the write. A metadata coordinator installs the shared baseline beforehand." width="1100" height="660"></a></figure>
+<p>Vector clocks track which writes depend on which, but they keep one counter for <em>every</em> node identity they have seen. That includes edge devices that stopped writing long ago. Sending the full clock with every request, replication message and response gets expensive as that history grows.</p>
+<p><strong>MORE-KV</strong> (<em>Metadata Overhead Reduction for Edge</em>) is a fully replicated, in-memory key-value store that I proposed and built from scratch in <strong>Go</strong> and <strong>gRPC</strong>. The replicas agree on a shared, immutable <strong>causal baseline</strong>: history that every one of them has already applied. Each replicated write then carries only the counters that differ from that baseline, so its exact timestamp is preserved. Clients keep a compact causal context, so any replica can check their dependencies before it accepts a new write.</p>
+<figure><a href="images/research-morekv-results.svg" title="Open full size"><img src="images/research-morekv-results.svg" alt="Hand-drawn figure: a vector clock holds counters for running replicas plus many historical identities; full clocks send every counter in the client request, replication messages and response, while MORE-KV sends a baseline version plus changed entries. A chart shows p50 write latency rising to 33.5 ms for full clocks at 10,000 clock dimensions while MORE-KV stays at 0.70 ms, about 48 times lower." width="1100" height="590"></a></figure>
+<p>I compared MORE-KV with a full-vector-clock version of the same system across <strong>2–16 replicas</strong>, <strong>up to 10,000 clock dimensions</strong> and values from 100 bytes to 100 KB. That came to 660 runs and 660,000 measured writes. With 4 replicas, 10,000 dimensions and 100-byte values, median write latency fell from <strong>33.55 ms to 0.70 ms</strong>, about <strong>48× lower</strong>. At small clock sizes, the two versions performed about the same. These experiments ran on a single machine over localhost. The guarantees I have verified so far cover causal ordering on the write side.</p>
+
+<h3>2. Decentralized Multi-Drone Formation and Communication</h3>
+<p class="when">Sep 2017 – Jan 2018 · Research Assistant, RADLab, New Jersey Institute of Technology</p>
+<p>This project, with Prof. Pramod Abichandani, studied decentralized formation coordination of multiple drones under communication constraints. I helped with the initial equipment setup and early inter-drone communication tests using Pixhawk flight controllers, GNSS, ROS, ArduPilot and DroneKit.</p>
+</section>
+
+<section id="publications">
+<h2>📝 Publications</h2>
+<h3>Manuscripts in preparation</h3>
+<ul>
+  <li><strong>Bhavesh Shah</strong>. MORE-KV: Reducing Vector-Clock Metadata Overhead with Shared Causal Baselines.<br><em>Manuscript in preparation for submission to an ACM venue; arXiv preprint to follow</em>, 2026.</li>
+</ul>
+</section>
+
+<section id="industry">
+<h2>💼 Industry Experience</h2>
+
+<h3>Objects On Net, Inc. (OOnet) — Data Engineer</h3>
+<p class="when">Fayetteville, GA | May 2024 – Mar 2025</p>
+<ul>
+  <li>Worked with the data architect to develop and maintain AWS-based <strong>PySpark ETL pipelines</strong> for MathBoxe, the company's mathematics learning platform for schools. The pipelines processed course enrollment, student activity and assessment data every few hours for reporting and application features.</li>
+  <li>Fixed a <strong>Spark small-file problem</strong> caused by writing school data updates too often. I staged incoming updates and wrote them in interval-based batches, which reduced the number of files and simplified downstream processing.</li>
+</ul>
+<figure><a href="images/industry-oonet.svg" title="Open full size"><img src="images/industry-oonet.svg" alt="Hand-drawn diagram: frequent school data updates (course enrollment, student activity, assessments). Before, writing each update produced many tiny files. After, updates are staged and written every interval as fewer, larger files for downstream processing." width="1100" height="480"></a></figure>
+
+<h3>Epsilon Data Management LLC — Senior Data Engineer</h3>
+<p class="when">New York, NY | Dec 2021 – Mar 2024</p>
+<ul>
+  <li>Worked on <strong>Scala/Spark pipelines</strong> on AWS EMR and Azure Databricks that maintained audience-segment membership data, including additions, removals and identifier deletions.</li>
+  <li>Implemented <strong>checkpointing with DynamoDB</strong>, so jobs process only new input and advance their checkpoints only after the updated state is saved. Moved common state-update logic into a <strong>shared library</strong> reused across jobs.</li>
+  <li>Found and fixed bugs that lost membership records when taxonomy data arrived late, created wrong input partitions from numeric date/time values and caused failures when older state files contained nulls.</li>
+  <li>Built a configurable <strong>test-data generator</strong> for Spark state-processing jobs. It creates related membership, taxonomy, previous-state and deletion datasets. Also helped prepare and run end-to-end tests on AWS EMR.</li>
+</ul>
+<figure><a href="images/industry-epsilon.svg" title="Open full size"><img src="images/industry-epsilon.svg" alt="Hand-drawn diagram of an incremental Spark job: read the last checkpoint from DynamoDB, load only newer input (membership changes, taxonomy data, identifier deletions), merge into the previous segment state using a shared state-update library, save the updated state, and only then advance the checkpoint. A test-data generator feeds end-to-end tests, and a box lists bugs found and fixed." width="1100" height="620"></a></figure>
+
+<h3>Earlier roles</h3>
+<ul>
+  <li><strong>Reliable Group</strong> — Big Data Developer, Hicksville, NY (Sep 2021 – Nov 2021). Built PySpark transformations in AWS Glue to move a retail client's on-premises ETL workflows to AWS, and reconciled the migrated data against the source with SQL checks.</li>
+  <li><strong>Bank of America</strong> — Data Engineer (Contract), New York, NY (Jul 2021 – Aug 2021). Handled Talend data ingestion for the Advanced AI &amp; Analytics Research Team, and wrote pandas code that parsed documents to prepare data for the team's machine learning work.</li>
+  <li><strong>Express Scripts</strong> — Big Data Developer (Contract), Franklin Lakes, NJ (Apr 2020 – Sep 2020). Maintained HiveQL scripts on Cloudera Hadoop for full and incremental processing of healthcare membership, benefit and claims data, and fixed missing or failed loads.</li>
+  <li><strong>Reliable Group</strong> — Software Developer, Hicksville, NY (Dec 2018 – Jul 2019). Prepared customer and sales data with SQL, contributed to a purchase-propensity proof of concept in Python and scikit-learn, then moved into HiveQL batch ETL on Hadoop.</li>
+  <li><strong>ALOT Process Instruments</strong> — Junior Instrumentation Engineer, Maharashtra, India (Jul 2014 – Jun 2016). Worked on manufacturing and quality control of industrial process instruments: calibration, accuracy testing and inspection.</li>
+</ul>
+</section>
+
+<section id="education">
+<h2>📖 Education</h2>
+<ul>
+  <li>🎓 <strong>M.S. in Analytics</strong> &nbsp;&nbsp;<em>May 2021</em>&nbsp; Harrisburg University of Science and Technology, Harrisburg, PA</li>
+  <li>🎓 <strong>M.S. in Computer Engineering</strong> &nbsp;&nbsp;<em>May 2018</em>&nbsp; New Jersey Institute of Technology, Newark, NJ</li>
+  <li>🎓 <strong>B.E. in Instrumentation Engineering</strong>, specialization in Embedded Systems &nbsp;&nbsp;<em>May 2014</em>&nbsp; University of Mumbai, India</li>
+</ul>
+</section>
+
+<section id="skills">
+<h2>🛠 Technical Skills</h2>
+<ul>
+  <li><strong>Languages:</strong> Go, Scala, Python (pandas, NumPy, scikit-learn), SQL, shell scripting</li>
+  <li><strong>Distributed &amp; big data systems:</strong> gRPC, Apache Spark (Scala, PySpark), Hadoop (HDFS, Cloudera, Hortonworks, Kerberos), Hive, Databricks, Delta Lake</li>
+  <li><strong>Databases:</strong> PostgreSQL, Teradata, DynamoDB, HBase</li>
+  <li><strong>Data engineering &amp; orchestration:</strong> Airflow, Sqoop, Terraform, Jenkins, Ansible</li>
+  <li><strong>Cloud:</strong> AWS (S3, EMR, Glue, EC2, RDS, IAM), Azure (Storage, Synapse, Data Factory, Databricks)</li>
+</ul>
+</section>
+
+<style>
+.foot{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+</style>
+<p class="foot">© 2026 Bhavesh Shah · Last updated December 2026</p>
+</main>
+</div>
+
+</body>
+</html>
